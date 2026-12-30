@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "disjoint": 1500,
+    "leaves": 4,
+    "tested": 20160
+  },
+  "script": "verify.py",
+  "script_sha256": "f3ec91d67a652bff6856571f004a95dc79608d7c93b24a101a883f942226d86e"
+}

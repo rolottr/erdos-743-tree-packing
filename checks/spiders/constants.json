@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "max_m": 240,
+    "max_order": 12,
+    "sequences": 1954
+  },
+  "script": "verify.py",
+  "script_sha256": "de0e32737ddb805cd4c4e9bc4f5723217b14a60e9bcf2c9693bfa428b118a5ed"
+}

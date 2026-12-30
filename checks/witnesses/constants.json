@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "edges": 2861,
+    "largest_order": 24,
+    "witnesses": 19
+  },
+  "script": "verify.py",
+  "script_sha256": "283aa54ce494d6eb730f1460dc4ad545326312183fb7ded96481e77433f795d8"
+}

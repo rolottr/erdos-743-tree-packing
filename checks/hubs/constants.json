@@ -1,0 +1,7 @@
+{
+  "constants": {
+    "limit": 145
+  },
+  "script": "verify.py",
+  "script_sha256": "ceb093b2b0b6ab06c8a68110d8645872e43c80d7be10d5d287e9253427fb818e"
+}
